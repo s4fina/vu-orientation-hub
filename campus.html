@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VU Campus and Student Resources</title>
+  <link rel="stylesheet" href="orientation.css">
+  <style>
+    .resource-page { width: min(1100px, 92%); margin: 35px auto; }
+    .resource-links { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0; }
+    .resource-links a { background: #174b7a; color: white; padding: 12px 16px; border-radius: 7px; text-decoration: none; }
+    .resource-links a:hover { background: #7b1838; }
+    .frame-box { background: white; padding: 18px; margin: 20px 0; border: 1px solid #dce4ec; border-radius: 12px; }
+    iframe { width: 100%; border: 2px solid #174b7a; border-radius: 8px; }
+    .resource-frame { height: 520px; }
+    .map-frame { height: 360px; }
+    .note { color: #637487; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img class="brand-logo" src="victoria-logo.webp" alt="Victoria University logo" width="200" height="116">
+      <div><p class="eyebrow">VICTORIA UNIVERSITY</p><h1>Campus and Student Resources</h1></div>
+    </div>
+    <nav class="top-nav" aria-label="Page navigation">
+      <a href="orientation.html">Orientation Hub</a>
+      <a href="#resources">Resources</a>
+      <a href="#map">Campus Map</a>
+    </nav>
+  </header>
+
+  <main class="resource-page">
+    <section id="resources" class="frame-box">
+      <h2>Open a student resource</h2>
+      <p>Select one of the links. The selected page will load in the named frame below, without replacing this page.</p>
+      <div class="resource-links">
+        <a href="https://vu.ac.ug/news-blog/victoria-university-empowers-students-with-free-ai-training-1745660784188" target="resourceFrame">Free AI Training</a>
+        <a href="https://vu.ac.ug/programmes/under-graduate" target="resourceFrame">Programmes</a>
+        <a href="https://www.education.go.ug/higher-education-students-financing-scheme/" target="resourceFrame">HESFS Loans</a>
+      </div>
+      <iframe class="resource-frame" name="resourceFrame" title="Selected Victoria University or government student resource" src="https://vu.ac.ug/"></iframe>
+      <p class="note">Some external websites may block display inside frames. If a page does not load here, open its link in a new browser tab.</p>
+    </section>
+
+    <section id="map" class="frame-box">
+      <h2>Victoria University campus location</h2>
+      <p>Map showing Victoria Towers, 1–13 Jinja Road, Kampala, Uganda.</p>
+      <iframe class="map-frame"
+        src="https://maps.google.com/maps?q=Victoria%20Towers%2C%201-13%20Jinja%20Road%2C%20Kampala%2C%20Uganda&output=embed"
+        title="Map showing Victoria University at Victoria Towers on Jinja Road in Kampala"
+        loading="lazy" allowfullscreen></iframe>
+    </section>
+    <p><a class="text-link" href="orientation.html">← Return to Orientation Hub</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <p>Victoria University Orientation and Student Support Hub – Academic prototype</p>
+  </footer>
+</body>
+</html>
